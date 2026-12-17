@@ -136,3 +136,7 @@ Keep it updated at the end of every working session (newest session at the botto
 - **19 Oct (late night)** — e3.py: extra questions for 18 cases still at 8 (rosacea, HS, NF1 got 4–5 more). Every viva post now has ≥9 questions (54 have exactly 9); total 1558 across 140 cases.
 - **19 Oct (late night)** — She felt viva content was too little; chose 'long cases first, viva-length bullets'. 25 long cases expanded to ~25–37 questions each (e4–e8). Next: short cases to 15–25 Qs.
 - **19 Oct (late night)** — Short cases expanded (e9–e17): all 140 viva posts now ≥15 questions; total 2520 questions. Long cases 25–37.
+
+## 2026-12-17 — Viva removed, Lasers added
+- Removed the ★ Viva pearls box from all 140 case pages and the whole Viva notes feature (140 viva posts, tools/viva generator). Publish now also deletes old "viva-…" posts from the shared list.
+- New Resident Corner section **Lasers** (12 posts, grouped: Basics, By target, Resurfacing, Other uses, Practice): physics, laser–tissue interaction, safety, vascular, pigment, tattoo, hair, ablative CO2/Er:YAG, fractional & acne scars, other lights (IPL/PDT/LED/excimer), pre/post care, quick chooser table. Written in our own words against the topic lists of Rook and the IADVL textbook; all drafts ("Needs review") until checked against the book pages.

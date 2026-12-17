@@ -1,0 +1,15 @@
+{
+ "data": {
+  "section": "Lasers",
+  "title": "Vascular lasers",
+  "summary": "PDL, KTP, long-pulsed Nd:YAG and IPL for port-wine stain, haemangioma, telangiectasia and rosacea",
+  "icon": "🩸",
+  "category": "By target",
+  "order": 3,
+  "body": "Target chromophore: **oxyhaemoglobin**. Choose the laser by vessel size and depth.\n\n## The lasers\n- **Pulsed dye laser (PDL) 585/595 nm** — the gold standard for superficial vascular lesions. Pulse 0.45–40 ms; dynamic cryogen cooling. Short pulses give purpura; longer (sub-purpuric) pulses give less bruising but may need more sessions\n- **KTP 532 nm** (frequency-doubled Nd:YAG) — fine facial telangiectasia; more melanin absorption, so risk of pigment change in dark skin\n- **Long-pulsed Nd:YAG 1064 nm** — deeper, larger, bluish vessels (venous lakes, reticular veins, hypertrophic or nodular port-wine stain); low Hb absorption, so higher fluence needed and higher scar risk\n- **Long-pulsed alexandrite 755 nm** — PDL-resistant and hypertrophic port-wine stain\n- **IPL (500–1200 nm with cut-off filters)** — diffuse redness, rosacea, poikiloderma of Civatte\n- Older: argon (488/514 nm, CW) — non-selective, scarring; now obsolete\n\n## Indications\n- **Port-wine stain** — PDL first choice. Start early (infancy) when lesions are thinner and smaller. Expect 10 or more sessions at 4–8 week intervals; facial lesions (V2 area less well) and lateral face respond better than limbs. Complete clearance is uncommon; re-darkening can occur over years. Hypertrophic or nodular lesions need longer wavelengths\n- **Infantile haemangioma** — oral **propranolol** is first-line. PDL helps superficial, ulcerated and residual telangiectatic lesions\n- **Facial telangiectasia, spider angioma, cherry angioma** — PDL, KTP\n- **Rosacea** (erythematotelangiectatic) — PDL, IPL, KTP\n- **Venous lake** — long-pulsed Nd:YAG, PDL\n- **Leg veins** — sclerotherapy is first choice; Nd:YAG for small veins or needle-phobic patients\n- Others: poikiloderma of Civatte, erythematous scars and striae rubrae, angiofibromas (TSC), pyogenic granuloma (small), warts, nail psoriasis\n\n## End points and after-care\n- PDL: purpura (lasts 7–14 days) or transient darkening\n- Nd:YAG: vessel spasm or disappearance; avoid stacking pulses\n- Ice, sun protection; avoid trauma to purpuric skin\n\n## Complications\n- Purpura, oedema, crusting\n- Hyper- or hypopigmentation (more in darker skin), blistering\n- Atrophic or hypertrophic scars (higher with Nd:YAG)\n\n## Sources\n- Rook's Textbook of Dermatology — lasers and energy-based devices\n- IADVL Textbook of Dermatology — lasers in dermatology\n- IADVL Dermatosurgery Task Force, Standard Guidelines of Care (IJDVL)\n_Written in our own words. Draft — check against the book pages before approving._",
+  "draft": true,
+  "banner": false,
+  "createdAt": 1797485399282,
+  "updatedAt": 1797485399282
+ }
+}

@@ -345,6 +345,12 @@
         for (let i = 0; i < gone.length; i += 400) { const b = fs.batch(); gone.slice(i, i + 400).forEach(id => b.delete(fs.collection("templates").doc(id))); await b.commit(); }
         DRX.lastPublishRemoved = gone.length;
       }
+      // retire the old Viva notes (ids "viva-…") that were removed from the app
+      if (mode === "missing" && col === "posts") {
+        const keep = new Set(items.map(x => x.id)); const gone = [...existing.keys()].filter(id => id.startsWith("viva-") && !keep.has(id));
+        for (let i = 0; i < gone.length; i += 400) { const b = fs.batch(); gone.slice(i, i + 400).forEach(id => b.delete(fs.collection("posts").doc(id))); await b.commit(); }
+        DRX.lastPublishRemoved = (DRX.lastPublishRemoved || 0) + gone.length;
+      }
     }
     DRX.lastPublishAdded = added; return total;
   };

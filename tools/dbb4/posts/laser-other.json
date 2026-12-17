@@ -1,0 +1,15 @@
+{
+ "data": {
+  "section": "Lasers",
+  "title": "Lasers and lights in other conditions",
+  "summary": "Excimer, IPL, PDT, LED and lasers for warts, acne, vitiligo and nails",
+  "icon": "💡",
+  "category": "Other uses",
+  "order": 9,
+  "body": "## Excimer 308 nm (XeCl)\n- Targeted UVB for **localised vitiligo**, psoriasis (plaque, scalp, palmoplantar), alopecia areata patches\n- See the Procedures post **Excimer 308 nm** for doses and protocol\n\n## Intense pulsed light (IPL)\n- Not a laser: a flash lamp emitting **non-coherent** polychromatic light (about 500–1200 nm); cut-off filters choose the range\n- Uses: hair reduction (light skin), facial redness and rosacea, lentigines and freckles, poikiloderma\n- More risk of burns and pigment change in dark skin\n\n## Photodynamic therapy (PDT)\n- Photosensitiser (5-aminolaevulinic acid, ALA, or methyl aminolaevulinate, MAL) is applied, then activated by blue (~410 nm) or red (~630 nm) light or daylight → reactive oxygen species\n- Uses: actinic keratoses, Bowen's disease, superficial BCC; also acne, warts\n- Main side effect: pain during illumination; then redness and crusting\n\n## Light-emitting diodes (LED) and low-level light\n- Blue light (~415 nm) acts on porphyrins of *C. acnes* — mild inflammatory acne\n- Red light (~630 nm) — anti-inflammatory, wound healing (evidence modest)\n\n## Other laser uses\n- **Warts** — PDL, long-pulsed Nd:YAG, CO2 ablation\n- **Acne** — PDL, 1450 nm diode, PDT (adjuncts; not first-line)\n- **Vitiligo** — excimer; fractional CO2 to help drug delivery or before grafting; Er:YAG for dermabrasion of recipient sites in grafting\n- **Onychomycosis** — Nd:YAG 1064 nm (results modest; oral antifungals remain the standard)\n- **Hypertrophic scars and keloids** — PDL for redness and itch, fractional laser with drug delivery\n- **Nail psoriasis** — PDL\n- **Hidradenitis suppurativa** — long-pulsed Nd:YAG (reduces follicles), CO2 for deroofing and excision\n\n## Sources\n- Rook's Textbook of Dermatology — lasers and energy-based devices\n- IADVL Textbook of Dermatology — lasers in dermatology\n- IADVL Dermatosurgery Task Force, Standard Guidelines of Care (IJDVL)\n_Written in our own words. Draft — check against the book pages before approving._",
+  "draft": true,
+  "banner": false,
+  "createdAt": 1797485399288,
+  "updatedAt": 1797485399288
+ }
+}

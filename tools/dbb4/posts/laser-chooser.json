@@ -1,0 +1,15 @@
+{
+ "data": {
+  "section": "Lasers",
+  "title": "Which laser for which condition — quick table",
+  "summary": "Target, laser and wavelength at a glance",
+  "icon": "🗂️",
+  "category": "Practice",
+  "order": 11,
+  "body": "## Vascular (target: haemoglobin)\n- Port-wine stain → **PDL 585/595**; hypertrophic → alexandrite 755, Nd:YAG 1064\n- Infantile haemangioma → propranolol first; PDL for superficial, ulcerated or residual lesions\n- Facial telangiectasia → PDL, KTP 532, IPL\n- Venous lake, deeper veins → long-pulsed Nd:YAG 1064\n- Rosacea redness → PDL, IPL\n\n## Pigment (target: melanin)\n- Lentigines, freckles → QS 532, QS ruby 694, QS alexandrite 755, IPL\n- Naevus of Ota, Hori's naevus → **QS Nd:YAG 1064**, QS alexandrite, QS ruby\n- Café-au-lait macule → QS 532 / 755 (test patch; recurrence)\n- Melasma → topicals first; laser toning only with caution\n\n## Tattoo (target: ink)\n- Black / blue-black → QS Nd:YAG 1064\n- Red, orange → QS 532\n- Green, blue → ruby 694, alexandrite 755\n- Picosecond devices → fewer sessions\n\n## Hair (target: melanin in follicle)\n- Skin types I–IV → alexandrite 755, diode 810, IPL\n- **Skin types V–VI → long-pulsed Nd:YAG 1064**, diode with long pulses\n\n## Water (ablation, resurfacing)\n- Warts, syringoma, xanthelasma, rhinophyma, DPN, seborrhoeic keratosis → **CO2 10,600** or Er:YAG 2940\n- Acne scars → fractional CO2 / Er:YAG, fractional 1550 Er:glass\n- Fine controlled ablation, darker skin → Er:YAG 2940\n\n## UV (immunomodulation)\n- Localised vitiligo, psoriasis, alopecia areata → **excimer 308**\n\n## Remember\n- Longer wavelength = deeper, and safer for melanin-rich skin\n- Pulse duration ≤ thermal relaxation time of the target\n- Bigger spot = deeper penetration\n- Q-switched end point = immediate whitening; PDL end point = purpura; hair end point = perifollicular oedema\n\n## Sources\n- Rook's Textbook of Dermatology — lasers and energy-based devices\n- IADVL Textbook of Dermatology — lasers in dermatology\n- IADVL Dermatosurgery Task Force, Standard Guidelines of Care (IJDVL)\n_Written in our own words. Draft — check against the book pages before approving._",
+  "draft": true,
+  "banner": false,
+  "createdAt": 1797485399290,
+  "updatedAt": 1797485399290
+ }
+}

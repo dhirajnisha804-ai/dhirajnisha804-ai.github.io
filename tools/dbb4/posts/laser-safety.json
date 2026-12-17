@@ -1,0 +1,15 @@
+{
+ "data": {
+  "section": "Lasers",
+  "title": "Laser safety",
+  "summary": "Laser classes, eye protection, fire, plume and the laser room",
+  "icon": "⚠️",
+  "category": "Basics",
+  "order": 2,
+  "body": "## Laser classes (IEC 60825-1)\n- **Class 1** — safe in normal use\n- **Class 1M, 2, 2M** — low power visible light; the blink reflex protects (aiming beams)\n- **Class 3R, 3B** — direct beam hurts the eye\n- **Class 4** — direct beam, reflections and even diffuse reflections damage eye and skin and can start a fire. **Almost all dermatology lasers are class 4**\n\n## Eye protection\n- Retina is at risk from visible and near-infrared lasers (400–1400 nm): the eye focuses the beam and can cause permanent central blind spots\n- Cornea and lens are at risk from far-infrared (CO2, Er:YAG) and UV (excimer)\n- Goggles must match the **wavelength** and have a suitable **optical density (OD)** — the wavelength and OD are printed on the frame\n- Everyone in the room wears them; the patient wears goggles or opaque metal eye shields. For eyelid work, use internal metal corneal shields\n- Never treat inside the orbital rim with hair lasers\n\n## Fire safety\n- Avoid alcohol-based preparations; let antiseptics dry\n- Keep oxygen away (especially with CO2); use wet gauze or drapes near the field\n- Keep a fire extinguisher and water at hand\n- Matte, non-reflective instruments\n\n## Laser plume\n- Smoke from CO2 and Er:YAG ablation can carry viable bacteria and viral DNA (HPV in wart plume), and chemical irritants\n- Use a smoke evacuator held within 1–2 cm of the field and high-filtration (laser/N95) masks\n\n## The laser room\n- Warning sign on the door, door locked or interlocked during use\n- Windows covered; no mirrors or reflective surfaces\n- Key-controlled machine, kept on stand-by when not firing\n- A trained laser safety officer; a register of treatments and settings\n- Written consent, test patch and photographs before treatment\n\n## Sources\n- Rook's Textbook of Dermatology — lasers and energy-based devices\n- IADVL Textbook of Dermatology — lasers in dermatology\n- IADVL Dermatosurgery Task Force, Standard Guidelines of Care (IJDVL)\n_Written in our own words. Draft — check against the book pages before approving._",
+  "draft": true,
+  "banner": false,
+  "createdAt": 1797485399281,
+  "updatedAt": 1797485399281
+ }
+}

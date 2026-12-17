@@ -1,0 +1,15 @@
+{
+ "data": {
+  "section": "Lasers",
+  "title": "Laser hair reduction",
+  "summary": "Lasers, skin type, parameters, sessions and complications",
+  "icon": "🪒",
+  "category": "By target",
+  "order": 6,
+  "body": "Target chromophore: **melanin in the hair shaft and bulb**. Heat spreads to the **bulge stem cells and dermal papilla** (extended theory of selective photothermolysis). Only **anagen** hair responds, so several sessions are needed.\n\n\"Reduction\", not removal: the aim is a long-term, stable reduction in the number of regrowing hairs, with finer and lighter regrowth.\n\n## The lasers\n- **Diode 800–810 nm** — the workhorse; skin types I–V\n- **Long-pulsed alexandrite 755 nm** — types I–IV; highest melanin absorption\n- **Long-pulsed Nd:YAG 1064 nm** — **safest for types V–VI** (Indian brown skin); less effective on fine hair\n- **IPL** (with filters) — types I–IV\n- Ruby 694 nm — historical; only for fair skin\n\n## Ideal patient\n- Dark, thick (terminal) hair on light skin. Fine, vellus, **white, grey, red or blond hair responds poorly** (no melanin)\n- Good indications: hirsutism (with medical work-up), unwanted facial and body hair, **pseudofolliculitis barbae**, pilonidal sinus (hair-related), hair in skin flaps or grafts\n\n## Before treatment\n- In hirsutism, look for **PCOS** and other hormonal causes; treat in parallel\n- No waxing, plucking or threading for about 4–6 weeks before (the root must be present). Shaving is fine\n- Shave the area the day before or the same day\n- Avoid sun tanning for 4 weeks; tanned skin raises the burn risk\n- Test patch in darker skin\n\n## Treatment\n- Contact cooling or cryogen; overlap passes by 10–20%\n- End point: **perifollicular erythema and oedema** within minutes\n- **Sessions:** usually 6–8 or more. Interval: 4–6 weeks on the face, 6–8 weeks on the body (matches the hair cycle)\n- Maintenance sessions may be needed\n\n## Complications\n- Pain, erythema, perifollicular oedema (expected)\n- Burns, blisters, crusting — especially with tanned skin or high fluence\n- Post-inflammatory hyper- or hypopigmentation\n- **Paradoxical hypertrichosis** — new hair growth near treated areas, especially on the face and neck of darker-skinned women; treat with more laser at adequate fluence\n- Leukotrichia, folliculitis, acneiform eruption\n- Eye injury if treating near the orbit — never treat inside the orbital rim\n\n## Sources\n- Rook's Textbook of Dermatology — lasers and energy-based devices\n- IADVL Textbook of Dermatology — lasers in dermatology\n- IADVL Dermatosurgery Task Force, Standard Guidelines of Care (IJDVL)\n_Written in our own words. Draft — check against the book pages before approving._",
+  "draft": true,
+  "banner": false,
+  "createdAt": 1797485399285,
+  "updatedAt": 1797485399285
+ }
+}

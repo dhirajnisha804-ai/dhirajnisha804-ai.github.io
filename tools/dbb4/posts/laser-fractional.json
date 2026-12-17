@@ -1,0 +1,15 @@
+{
+ "data": {
+  "section": "Lasers",
+  "title": "Fractional lasers and acne scars",
+  "summary": "Fractional ablative and non-ablative lasers; choosing treatment by scar type",
+  "icon": "🕳️",
+  "category": "Resurfacing",
+  "order": 8,
+  "body": "## Fractional photothermolysis (Manstein et al., 2004)\nThe beam is split into many microscopic columns called **microthermal zones (MTZ)**, each about 100–400 µm wide. Untreated skin between the columns heals the wounds quickly. Results: faster healing, shorter downtime and fewer complications than full ablation, but more sessions are needed.\n\n## Types\n- **Fractional ablative** — CO2 10,600 nm, Er:YAG 2940 nm, Er:YSGG 2790 nm: tiny channels of vaporised tissue; better results, 3–7 days of downtime\n- **Fractional non-ablative** — Er:glass 1540/1550 nm, 1927 nm thulium, 1440 nm: columns of coagulation under an intact epidermis; little downtime, more sessions\n- **Settings:** depth is set by energy per microbeam (mJ); the fraction of skin treated by density (%). In skin of colour, prefer **lower density** and more sessions\n\n## Acne scars — choose by type\n- **Ice-pick scars** — TCA CROSS, punch excision\n- **Boxcar scars** — fractional CO2/Er:YAG, TCA CROSS (shallow), punch elevation\n- **Rolling scars** — **subcision** plus fractional laser or microneedling (with or without radiofrequency)\n- **Hypertrophic scars and keloids** — intralesional steroid, PDL for redness, fractional laser to help drug delivery\n- Usually a **combination** works best. Treat active acne first\n- Typical course: 3–6 sessions at 4–8 week intervals\n\n## Other uses\n- Striae (distensae), surgical and traumatic scars, photoageing, fine wrinkles\n- Hypopigmented scars (some repigmentation)\n- Laser-assisted drug delivery (e.g. topical 5-FU in vitiligo, steroids in scars)\n- Melasma (non-ablative, with caution — relapses are frequent)\n\n## Complications\n- Erythema, oedema, pinpoint bleeding (ablative)\n- PIH — common in types IV–VI; reduce density, give sun protection and topical depigmenting agents after\n- Acneiform eruption, milia, HSV reactivation\n- Rare: scarring, infection\n\n## Sources\n- Rook's Textbook of Dermatology — lasers and energy-based devices\n- IADVL Textbook of Dermatology — lasers in dermatology\n- IADVL Dermatosurgery Task Force, Standard Guidelines of Care (IJDVL)\n_Written in our own words. Draft — check against the book pages before approving._",
+  "draft": true,
+  "banner": false,
+  "createdAt": 1797485399287,
+  "updatedAt": 1797485399287
+ }
+}

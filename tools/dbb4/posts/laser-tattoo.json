@@ -1,0 +1,15 @@
+{
+ "data": {
+  "section": "Lasers",
+  "title": "Tattoo removal",
+  "summary": "Matching the laser to the ink colour, sessions, and problems",
+  "icon": "🖊️",
+  "category": "By target",
+  "order": 5,
+  "body": "Ink particles are very small, so they need **nanosecond (Q-switched)** or **picosecond** pulses. Macrophages then clear the fragments slowly through lymphatics, so sessions are spaced **at least 6–8 weeks** apart.\n\n## Match the wavelength to the colour\n- **Black, dark blue** — QS Nd:YAG 1064 nm (best in dark skin); also ruby 694 and alexandrite 755\n- **Red, orange, purple** — QS Nd:YAG 532 nm\n- **Green** — ruby 694 nm, alexandrite 755 nm\n- **Blue** — ruby, alexandrite\n- **Yellow, light colours** — poorly responsive (532 nm partly)\n- Multicoloured tattoos need more than one wavelength\n\n## What predicts the number of sessions\n- **Amateur** tattoos clear faster than **professional** ones (less ink, more superficial)\n- Black clears best; coloured, layered or cover-up tattoos are harder\n- Distal limbs clear slower (less lymphatic drainage)\n- Darker skin types need lower fluence, so more sessions\n- The **Kirby–Desai scale** scores skin type, location, colour, amount of ink, scarring and layering to estimate sessions\n- Traumatic tattoos (road dust, gunpowder) respond well to QS lasers; **gunpowder** can ignite (microexplosions) — test spot first\n\n## Problems\n- **Paradoxical darkening** — cosmetic tattoos (lip liner, eyebrow, skin-coloured, white, red) containing iron oxide or titanium dioxide can turn black. Always do a **test spot** first\n- **Allergic reaction** — red ink (mercury sulphide/cinnabar) allergies; laser can release antigen and cause systemic allergy. Avoid laser on an allergic tattoo, or use ablative/surgical removal under cover\n- Hypopigmentation (ruby, alexandrite in dark skin), hyperpigmentation\n- Textural change and scarring (with too high fluence or too short intervals)\n- Incomplete clearance — explain this before starting\n\n## After-care\n- Expect whitening, pinpoint bleeding, oedema, sometimes blisters\n- Antibiotic ointment or petrolatum, non-stick dressing\n- Strict sun protection between sessions\n\n## Sources\n- Rook's Textbook of Dermatology — lasers and energy-based devices\n- IADVL Textbook of Dermatology — lasers in dermatology\n- IADVL Dermatosurgery Task Force, Standard Guidelines of Care (IJDVL)\n_Written in our own words. Draft — check against the book pages before approving._",
+  "draft": true,
+  "banner": false,
+  "createdAt": 1797485399284,
+  "updatedAt": 1797485399284
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "data": {
+  "section": "Lasers",
+  "title": "Pigment lasers",
+  "summary": "Q-switched and picosecond lasers for epidermal and dermal pigmentation",
+  "icon": "🟤",
+  "category": "By target",
+  "order": 4,
+  "body": "Target chromophore: **melanin** in melanosomes. Use **Q-switched (nanosecond)** or **picosecond** lasers so pigment shatters without heating the surrounding tissue. End point: **immediate whitening**.\n\n## The lasers\n- **QS Nd:YAG 1064 nm** — deepest; safest in skin types IV–VI; dermal pigment\n- **QS frequency-doubled Nd:YAG 532 nm** — epidermal pigment; more risk of post-inflammatory change in dark skin\n- **QS ruby 694 nm** — epidermal and dermal pigment; high melanin absorption, so more hypopigmentation in dark skin\n- **QS alexandrite 755 nm** — epidermal and dermal pigment\n- **Picosecond 532 / 755 / 1064 nm** — fewer sessions, less heat\n- Long-pulsed lasers and IPL are also used for lentigines and freckles in lighter skin\n\n## Epidermal pigmentation (respond quickly, 1–3 sessions)\n- Solar lentigines, ephelides (recur with sun exposure)\n- Seborrhoeic keratosis (flat) — ablative lasers or QS 532\n- **Café-au-lait macules** — unpredictable; recurrence and mottling are common; test patch first\n- **Becker's naevus** — pigment improves partly; hair needs a hair laser\n\n## Dermal pigmentation (need many sessions, 2–3 months apart)\n- **Naevus of Ota** — QS 1064, ruby or alexandrite; excellent response after several sessions; children respond faster. The best-established indication\n- **Hori's naevus (ABNOM)** — QS 1064 / 755; post-inflammatory hyperpigmentation common, so add topical depigmenting agents and sunscreen\n- Naevus of Ito, blue naevus — fair response\n- **Drug-induced pigmentation** — minocycline, amiodarone respond variably\n\n## Melasma — handle with care\n- **Lasers are not first-line.** Start with sun protection and topicals (hydroquinone-based triple combination, azelaic acid, tranexamic acid)\n- Low-fluence QS Nd:YAG (\"laser toning\") can help resistant cases, but relapse, rebound darkening and **mottled (confetti) hypopigmentation** are known risks, especially with frequent sessions\n- Post-inflammatory hyperpigmentation also responds poorly and can worsen\n\n## Contraindications and cautions\n- Suspicious or atypical pigmented lesions — **never laser a lesion that may be melanoma**; biopsy first\n- Congenital melanocytic naevi — controversial; recurrence, and laser can mask change\n- Tanned skin, active infection, unrealistic expectations\n\n## Complications\n- Post-inflammatory hyper- or hypopigmentation (common in Indian skin)\n- Pinpoint bleeding, crusting, blistering\n- Textural change, scarring (rare with correct settings)\n\n## Sources\n- Rook's Textbook of Dermatology — lasers and energy-based devices\n- IADVL Textbook of Dermatology — lasers in dermatology\n- IADVL Dermatosurgery Task Force, Standard Guidelines of Care (IJDVL)\n_Written in our own words. Draft — check against the book pages before approving._",
+  "draft": true,
+  "banner": false,
+  "createdAt": 1797485399283,
+  "updatedAt": 1797485399283
+ }
+}

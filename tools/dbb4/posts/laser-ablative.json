@@ -1,0 +1,15 @@
+{
+ "data": {
+  "section": "Lasers",
+  "title": "Ablative lasers: CO2 and Er:YAG",
+  "summary": "Water-targeting lasers for resurfacing and for removing benign lesions",
+  "icon": "🔥",
+  "category": "Resurfacing",
+  "order": 7,
+  "body": "Target chromophore: **water**. Tissue is vaporised layer by layer.\n\n## CO2 laser (10,600 nm)\n- Absorbed by water; each pass vaporises about 20–100 µm and leaves a zone of thermal coagulation, which seals small vessels (good **haemostasis**) and tightens collagen\n- Modes: continuous (cutting/vaporising), superpulsed or ultrapulsed (resurfacing), **fractional**\n- Delivered by an articulated arm\n\n## Er:YAG laser (2940 nm)\n- Absorbed **10–15 times more** by water than CO2, so it ablates finely with little heat\n- Less thermal damage: faster healing, less redness and hypopigmentation, but more bleeding and less collagen tightening\n- Good for skin of colour and for fine, controlled ablation\n\n## Uses for lesion removal (CO2 or Er:YAG)\n- Warts (common, plantar, periungual, genital) — wear a mask: the plume carries HPV\n- Seborrhoeic keratoses, dermatosis papulosa nigra, skin tags\n- **Syringoma**, xanthelasma, trichoepithelioma, angiofibroma, sebaceous hyperplasia\n- **Rhinophyma** — sculpting\n- Epidermal naevus (recurrence common), actinic cheilitis\n- Superficial BCC and Bowen's disease (selected cases only; other treatments preferred)\n- Milia, cysts (with drainage), earlobe keloid (as part of combination)\n\n## Uses for resurfacing\n- Acne and other atrophic scars, photoageing and wrinkles, traumatic scars\n\n## Complications\n- **Post-inflammatory hyperpigmentation** — very common in Indian skin; usually temporary\n- Prolonged erythema (weeks to months)\n- Infection — HSV reactivation (give antiviral prophylaxis for perioral work), bacterial, candida\n- Milia, acneiform eruptions, contact dermatitis to topicals\n- **Delayed hypopigmentation** (especially after fully ablative CO2)\n- Scarring, ectropion (lower eyelid)\n\n## Sources\n- Rook's Textbook of Dermatology — lasers and energy-based devices\n- IADVL Textbook of Dermatology — lasers in dermatology\n- IADVL Dermatosurgery Task Force, Standard Guidelines of Care (IJDVL)\n_Written in our own words. Draft — check against the book pages before approving._",
+  "draft": true,
+  "banner": false,
+  "createdAt": 1797485399286,
+  "updatedAt": 1797485399286
+ }
+}

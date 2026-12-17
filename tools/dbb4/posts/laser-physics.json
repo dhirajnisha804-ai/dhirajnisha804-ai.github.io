@@ -1,0 +1,15 @@
+{
+ "data": {
+  "section": "Lasers",
+  "title": "Laser physics and parameters",
+  "summary": "What LASER means, its 4 properties, parts, modes and the parameters you set",
+  "icon": "🔬",
+  "category": "Basics",
+  "order": 0,
+  "body": "LASER = **L**ight **A**mplification by **S**timulated **E**mission of **R**adiation. An excited atom hit by a photon of the right energy releases a second, identical photon — this is stimulated emission (Einstein, 1917). The first working laser was Maiman's ruby laser (1960); Goldman began dermatological use in the 1960s.\n\n## Properties of laser light\n- **Monochromatic** — one wavelength, so it can be matched to one chromophore\n- **Coherent** — waves in phase in time and space\n- **Collimated** — parallel beam, little divergence, so energy stays concentrated over distance\n- **High intensity** — large energy in a small spot\n\n## Parts of a laser\n- **Gain (lasing) medium** — names the laser: solid (ruby, Nd:YAG, Er:YAG, alexandrite, diode), liquid (dye), gas (CO2, argon, excimer XeCl), vapour (copper)\n- **Pumping (energy) source** — flash lamp, electric current, another laser\n- **Optical resonator** — a fully reflecting mirror and a partially reflecting mirror at each end\n- **Delivery system** — articulated arm (CO2), fibre-optic cable (most visible / near-IR lasers), handpiece with spot-size control\n- **Cooling** — contact (chilled sapphire tip), cryogen spray, cold air\n\n## Modes of emission\n- **Continuous wave (CW)** — constant beam (old argon, CO2) — non-selective heating, more scarring\n- **Quasi-CW** — CW chopped by a shutter (KTP, copper vapour)\n- **Pulsed** — milliseconds (long-pulsed: PDL, hair lasers)\n- **Q-switched** — nanoseconds (5–100 ns), very high peak power → photoacoustic/photomechanical effect (pigment, tattoo)\n- **Picosecond** — 300–900 ps; stronger photomechanical effect, better for small ink particles\n- **Fractional** — beam split into microscopic columns with untreated skin in between\n\n## Parameters you set\n- **Wavelength (nm)** — decides the target (chromophore) and the depth: longer wavelength (up to ~1300 nm) goes deeper\n- **Fluence (J/cm²)** — energy per area; the main \"dose\"\n- **Irradiance / power density (W/cm²)** — power per area\n- **Pulse duration (pulse width)** — should be ≤ thermal relaxation time of the target\n- **Spot size (mm)** — larger spot = less scatter = deeper penetration at the same fluence\n- **Repetition rate (Hz)** and **number of passes**\n\n## Sources\n- Rook's Textbook of Dermatology — lasers and energy-based devices\n- IADVL Textbook of Dermatology — lasers in dermatology\n- IADVL Dermatosurgery Task Force, Standard Guidelines of Care (IJDVL)\n_Written in our own words. Draft — check against the book pages before approving._",
+  "draft": true,
+  "banner": false,
+  "createdAt": 1797485399279,
+  "updatedAt": 1797485399279
+ }
+}

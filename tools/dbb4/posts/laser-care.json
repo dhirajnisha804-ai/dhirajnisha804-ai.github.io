@@ -1,0 +1,15 @@
+{
+ "data": {
+  "section": "Lasers",
+  "title": "Before and after laser: care and complications",
+  "summary": "Patient selection, consent, test patch, isotretinoin, HSV prophylaxis and after-care in skin of colour",
+  "icon": "🧴",
+  "category": "Practice",
+  "order": 10,
+  "body": "## Before treatment\n- **History:** skin type (Fitzpatrick), sun exposure and tanning, keloid tendency, HSV episodes, photosensitivity, drugs (photosensitising drugs, gold, anticoagulants, isotretinoin), pregnancy, pacemaker (for RF devices), unrealistic expectations, body dysmorphic disorder\n- **Examine:** confirm the diagnosis; biopsy if a pigmented lesion looks atypical\n- **Informed written consent** — benefits, number of sessions, cost, chance of incomplete response, and risks\n- **Standard photographs** — same light, angle and background each time\n- **Test patch** in skin types IV–VI or new indications; review after 1–2 weeks (4–6 weeks for pigment)\n- Strict **sun protection** for 4 weeks before; no tanning\n- **Antiviral prophylaxis** (acyclovir or valacyclovir) for perioral or full-face ablative work, starting a day before and continuing until re-epithelialisation\n- **Isotretinoin:** the older advice was to wait 6–12 months before resurfacing; recent consensus finds little evidence for this delay with many procedures. Follow your unit's policy, and be cautious with fully ablative resurfacing\n- Some clinicians use hydroquinone or other depigmenting agents before treatment in dark skin; evidence is limited\n\n## On the day\n- Remove make-up; clean with non-alcohol cleanser\n- Anaesthesia as needed: topical (EMLA, applied under occlusion for 45–60 min), cooling, nerve blocks, tumescent for large ablative areas\n- Eye protection for everyone; check the settings against the record\n\n## After treatment\n- Cool compresses; mild topical steroid for marked redness (short)\n- **Non-ablative:** gentle cleanser, moisturiser, sunscreen\n- **Ablative:** keep the wound moist with petrolatum; dilute vinegar soaks; no picking; make-up after re-epithelialisation (about 5–7 days)\n- **Strict broad-spectrum sunscreen** and sun avoidance for at least 4–6 weeks\n- Review at 1–2 weeks\n\n## Complications in Indian skin\n- **Post-inflammatory hyperpigmentation** — the most common problem. Prevent with lower fluence, longer wavelengths, good cooling, wider intervals and sun protection. Treat with topical depigmenting agents and sunscreen\n- Hypopigmentation — may be permanent (ruby, fully ablative CO2)\n- Blisters, burns, crusting\n- Scarring, keloids\n- Infection — HSV, bacterial, candida\n- Paradoxical hypertrichosis (hair lasers), paradoxical darkening (tattoo lasers)\n- Eye injury\n\n## Sources\n- Rook's Textbook of Dermatology — lasers and energy-based devices\n- IADVL Textbook of Dermatology — lasers in dermatology\n- IADVL Dermatosurgery Task Force, Standard Guidelines of Care (IJDVL)\n_Written in our own words. Draft — check against the book pages before approving._",
+  "draft": true,
+  "banner": false,
+  "createdAt": 1797485399289,
+  "updatedAt": 1797485399289
+ }
+}
